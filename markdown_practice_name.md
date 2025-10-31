@@ -1,2 +1,2 @@
 # Hello world
-***Hello *** world is world being helloed and worlding helloings.
+***Hello*** world is world being helloed and worlding helloings.
